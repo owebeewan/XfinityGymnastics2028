@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Utilities/Utilities.csproj" />
+  <Project Path="XfinityGymnastics2028/XfinityGymnastics2028.csproj" />
+</Solution>
